@@ -35,7 +35,7 @@ body {
 }
 
 .page {
-  max-width: 720px;
+  max-width: 800px;
   margin: 0 auto;
   padding: 4rem 1.5rem 2rem;
 }
@@ -118,6 +118,8 @@ h2 {
   padding-left: 1.4rem;
 }
 
+.interests:last-child { margin-bottom: 0; }
+
 .interests li {
   margin-bottom: 0.25rem;
   font-weight: 500;
@@ -177,6 +179,36 @@ h3 {
   color: var(--muted);
   font-style: italic;
 }
+
+/* ===== Publications ===== */
+.pub h3 { line-height: 1.4; }
+
+.pub-title { color: var(--text); }
+.pub-title:hover { color: var(--accent-hover); }
+
+.authors {
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+}
+
+.authors strong { font-weight: 600; }
+
+.venue {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.pub-links {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 0.25rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.pub-links a::before { content: "["; color: var(--muted); }
+.pub-links a::after  { content: "]"; color: var(--muted); }
 
 /* ===== Skills ===== */
 .skills div {
